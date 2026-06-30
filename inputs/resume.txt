@@ -1,0 +1,14 @@
+Sahil Panda
+Software Engineer
+
+Email: sahil@gmail.com
+Phone: +91 9876543210
+
+Skills:
+React, Node.js, MongoDB
+
+Experience:
+Software Engineer at Google (2023-Present)
+
+Education:
+B.Tech CSE

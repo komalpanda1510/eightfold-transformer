@@ -1,0 +1,8 @@
+{
+  "fields": [
+    { "path": "full_name" },
+    { "path": "emails" },
+    { "path": "phones" }
+  ],
+  "include_confidence": true
+}
